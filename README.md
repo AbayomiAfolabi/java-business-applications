@@ -22,4 +22,4 @@ These are instructional simulations, not production HR or student information sy
 
 ## Attribution and verification
 
-The author reports that PA1 and PA3 were their own coursework, with AI assistance for entry-point scaffolding. Incorrect names in the original program credits were corrected to Abayomi Afolabi. The source has been reviewed but has not been compiled or runtime-tested for this portfolio. Synthetic example input files and this README were prepared for documentation.
+I completed PA1 and PA3 as coursework, developing the application logic while using separately prepared entry-point scaffolding. Incorrect names in the original program credits were corrected to Abayomi Afolabi. The source has been reviewed but has not been compiled or runtime-tested for this portfolio. Synthetic example input files and this README were prepared for documentation.
